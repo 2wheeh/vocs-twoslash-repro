@@ -5,6 +5,7 @@ import type { PathsForPages } from 'waku/router'
 
 // prettier-ignore
 type Page =
+  | { path: '/blank'; render: 'static' }
   | { path: '/'; render: 'static' }
   | { path: '/minimal'; render: 'static' }
 

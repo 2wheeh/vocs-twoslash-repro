@@ -11,5 +11,9 @@ export default defineConfig({
       text: 'minimal',
       link: '/minimal',
     },
+    {
+      text: 'blank',
+      link: '/blank',
+    },
   ],
 });
